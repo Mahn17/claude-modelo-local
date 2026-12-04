@@ -4,6 +4,8 @@
 
 Claude actúa como arquitecto y revisor; el modelo local hace el trabajo pesado y barato. Todo se instala con un solo comando, a nivel de usuario, y queda disponible en todos sus proyectos.
 
+📖 La historia completa (cómo medí en qué se va el consumo, qué modelos probé y por qué el reparto quedó así) está en el artículo [**Un modelo local como ayudante de Claude Code: qué conviene delegarle y qué no**](https://medium.com/@mahn10/un-modelo-local-como-ayudante-de-claude-code-qu%C3%A9-conviene-delegarle-y-qu%C3%A9-no-928d74af524b).
+
 > Probado con Claude Code 2.1 (extensión de VS Code y CLI), LM Studio y Qwen3.8 27B en una RTX 3060 de 12 GB, sobre Linux (Arch y Debian en contenedor). El instalador de Windows está escrito pero no se ha probado en una máquina real.
 
 ---
@@ -340,7 +342,7 @@ El servidor toma como raíz del proyecto la carpeta desde la que Claude Code lo 
 ```
 claude-modelo-local/
 ├── README.md                        # esta guía
-├── ARTICULO.md                      # la historia del proyecto, en formato de artículo
+├── ARTICULO.md                      # el artículo (publicado en Medium, enlace al inicio)
 ├── LICENSE                          # licencia MIT
 ├── instalar.sh                      # envoltorio Linux/macOS: elige Python o trae uv
 ├── instalar.ps1                     # envoltorio Windows
